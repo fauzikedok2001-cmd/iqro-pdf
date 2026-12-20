@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Iqro\' PDF</string>
+    <string name="empty_hint">Pembaca PDF tanpa iklan.\nPilih file, atau buka PDF dari aplikasi lain.</string>
+    <string name="pick_pdf">Pilih file PDF</string>
+</resources>
